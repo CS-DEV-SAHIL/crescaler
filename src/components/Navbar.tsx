@@ -1,4 +1,5 @@
 import { useState, useEffect } from 'react';
+import logo from '@/assets/logo.webp';
 import { Link, useLocation } from 'react-router-dom';
 import { ChevronDown, Menu, X, ArrowRight } from 'lucide-react';
 
@@ -45,12 +46,7 @@ const Navbar = () => {
           <div className="flex items-center justify-between h-18">
             {/* Logo */}
             <Link to="/" className="flex items-center gap-2.5 group">
-              <div
-                className="w-9 h-9 rounded-lg flex items-center justify-center font-black text-base transition-transform duration-300 group-hover:scale-105"
-                style={{ background: 'hsl(68 100% 50%)', color: 'hsl(0 0% 5.5%)' }}
-              >
-                A
-              </div>
+              <img src={logo} alt="Logo" className="w-9 h-9 object-contain transition-transform duration-300 group-hover:scale-105" />
               <span className="font-bold text-[1.1rem] tracking-tight text-foreground">
                 Axiom
               </span>

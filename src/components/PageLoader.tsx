@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import logo from '@/assets/logo.webp';
 
 interface PageLoaderProps {
   onComplete: () => void;
@@ -32,12 +33,7 @@ const PageLoader = ({ onComplete }: PageLoaderProps) => {
           transform: exiting ? 'scale(0.88)' : 'scale(1)',
         }}
       >
-        <div
-          className="w-10 h-10 rounded-xl flex items-center justify-center text-foreground font-black text-lg"
-          style={{ background: 'hsl(68 100% 50%)' }}
-        >
-          A
-        </div>
+        <img src={logo} alt="Logo" className="w-10 h-10 object-contain" />
         <span className="font-bold text-xl tracking-tight text-foreground">Axiom</span>
       </div>
 

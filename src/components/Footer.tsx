@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import logo from '@/assets/logo.webp';
 import { ArrowUpRight, Twitter, Linkedin, Instagram, Github } from 'lucide-react';
 
 const Footer = () => {
@@ -32,12 +33,7 @@ const Footer = () => {
           {/* Brand */}
           <div className="col-span-2 md:col-span-1">
             <div className="flex items-center gap-2 mb-4">
-              <div
-                className="w-9 h-9 rounded-lg flex items-center justify-center font-black text-base"
-                style={{ background: 'hsl(68 100% 50%)', color: 'hsl(0 0% 5.5%)' }}
-              >
-                A
-              </div>
+              <img src={logo} alt="Logo" className="w-9 h-9 object-contain" />
               <span className="font-bold text-lg tracking-tight">Axiom</span>
             </div>
             <p className="text-background/50 text-sm leading-relaxed max-w-[200px]">

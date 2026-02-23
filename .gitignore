@@ -2,7 +2,9 @@
 node_modules/
 .pnp
 .pnp.js
-
+node_modules
+build
+.env
 # Testing
 coverage/
 .nyc_output/
